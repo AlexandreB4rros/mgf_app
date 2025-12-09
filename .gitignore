@@ -1,0 +1,8 @@
+# Iguinorar arquivos temporários
+__pycache__/
+build/
+
+# Iguinorar arquivos de configuração do sistema
+.env
+.cog
+.vscode/
