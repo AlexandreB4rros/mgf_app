@@ -6,3 +6,4 @@ build/
 .env
 .cog
 .vscode/
+datamanager_api/datamanager/db/config_db.env
